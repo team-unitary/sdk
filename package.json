@@ -1,0 +1,40 @@
+{
+  "name": "@unitary/sdk",
+  "version": "0.1.0",
+  "description": "Rent GPUs and host AI agents with Unitary Compute Credits (CC) from any TypeScript or JavaScript app.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "viem": "^2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3",
+    "viem": "^2.58.14"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "homepage": "https://unitary.cloud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/team-unitary/sdk.git"
+  },
+  "license": "UNLICENSED"
+}
