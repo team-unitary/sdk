@@ -1,5 +1,7 @@
 # @unitary/sdk
 
+[![Unitary on HEY Research Lab](https://heyresearch.xyz/api/badge/unitary)](https://heyresearch.xyz/project/unitary?utm_source=badge&utm_medium=readme)
+
 Rent GPUs and host AI agents with **Unitary Compute Credits (CC)** from any TypeScript or JavaScript app.
 
 The SDK signs in with a wallet, buys and sends credits, opens a rental onchain and waits until the machine is ready. An AI agent with its own wallet can use it to pay for its own compute.
