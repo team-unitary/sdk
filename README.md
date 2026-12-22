@@ -1,4 +1,4 @@
-# @unitary/sdk
+# @useunitary/sdk
 
 [![Unitary on HEY Research Lab](https://heyresearch.xyz/api/badge/unitary)](https://heyresearch.xyz/project/unitary?utm_source=badge&utm_medium=readme)
 
@@ -13,15 +13,13 @@ The SDK signs in with a wallet, buys and sends credits, opens a rental onchain a
 ## Install
 
 ```bash
-npm install github:team-unitary/sdk viem
+npm install @useunitary/sdk viem
 ```
-
-The package is not on npm yet.
 
 ## Quick start
 
 ```ts
-import { Unitary } from "@unitary/sdk";
+import { Unitary } from "@useunitary/sdk";
 import { createWalletClient, defineChain, http } from "viem";
 import { privateKeyToAccount } from "viem/accounts";
 
