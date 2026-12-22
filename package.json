@@ -1,6 +1,6 @@
 {
   "name": "@unitary/sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rent GPUs and host AI agents with Unitary Compute Credits (CC) from any TypeScript or JavaScript app.",
   "type": "module",
   "main": "./dist/index.js",
@@ -36,5 +36,5 @@
     "type": "git",
     "url": "git+https://github.com/team-unitary/sdk.git"
   },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
